@@ -1,47 +1,76 @@
 {
   "code": "P010",
   "order": 10,
+  "featuredOrder": 1,
   "period": { "es": "2026 - Actualidad", "en": "2026 - Present" },
-  "level": "lab",
+  "level": "featured",
   "status": {
-    "es": "I+D en fase inicial",
-    "en": "Early-stage R&D"
+    "es": "Plataforma operativa · I+D",
+    "en": "Working platform · R&D"
   },
   "website": "https://bluemonkeyrobotics.com/",
+  "visual": {
+    "steps": {
+      "es": [
+        "Mecánica y electrónica",
+        "Firmware y supervisión",
+        "Pruebas funcionales"
+      ],
+      "en": [
+        "Mechanics and electronics",
+        "Firmware and supervision",
+        "Functional testing"
+      ]
+    },
+    "caption": {
+      "es": "Integración funcional de una plataforma de pruebas. Diagrama conceptual, no representación física del robot.",
+      "en": "Functional integration of a test platform. Conceptual diagram, not a depiction of the physical robot."
+    }
+  },
   "architecture": {
     "es": [
-      "Definir la tarea",
-      "Diseñar y construir",
-      "Integrar sensores e IA",
-      "Probar y validar"
+      "Diseño modular e impresión 3D",
+      "Electrónica y firmware",
+      "Movimiento y teleoperación",
+      "Sensores y telemetría",
+      "Experimentación y validación"
     ],
     "en": [
-      "Define the task",
-      "Design and build",
-      "Integrate sensors and AI",
-      "Test and validate"
+      "Modular design and 3D printing",
+      "Electronics and firmware",
+      "Motion and teleoperation",
+      "Sensors and telemetry",
+      "Experimentation and validation"
     ]
   },
   "copy": {
     "es": {
-      "title": "BlueMonkey Robotics",
-      "strapline": "Coimpulso desde Málaga una iniciativa de I+D orientada a la robótica como servicio (RaaS), con sistemas modulares, percepción con IA y cooperación entre robots.",
-      "context": "El proyecto parte de tareas reales de empresas y personas para estudiar su automatización mediante robótica.",
-      "problem": "Cada aplicación requiere contrastar autonomía, viabilidad técnica, operación y coste antes de plantear un servicio.",
-      "system": "El primer desarrollo, Lucy, es un rover experimental planteado para validar una base reutilizable, atendiendo a fiabilidad, mantenimiento y coste.",
-      "contribution": "Coimpulso BlueMonkey Robotics junto a Jeanpaulo, combinando ingeniería, prototipado e inteligencia artificial aplicada.",
-      "impact": "La iniciativa está en fase de investigación y desarrollo; la validación de Lucy orientará futuros desarrollos y aplicaciones.",
-      "confidentiality": "El resumen se basa en la web corporativa pública. Las líneas de investigación y objetivos de validación no se presentan como servicios desplegados ni capacidades demostradas."
+      "title": "Lucy · BlueMonkey Robotics",
+      "subtitle": "Robótica móvil y experimentación hacia Physical AI",
+      "strapline": "Una plataforma modular de robótica móvil que ya funciona y sirve de base para investigar nuevas capacidades de percepción, control y autonomía.",
+      "context": "En BlueMonkey Robotics desarrollamos una base experimental propia para conectar mecánica, electrónica y software con tareas en el entorno físico.",
+      "problem": "La investigación necesita una plataforma reproducible sobre la que integrar componentes, observar su comportamiento y contrastar hipótesis con pruebas físicas.",
+      "system": "Lucy integra estructura modular e impresión 3D, electrónica embebida y firmware de movimiento. Combina teleoperación, lectura de encoders, odometría y supervisión con sensorización frontal.",
+      "contribution": "Coimpulso BlueMonkey Robotics y participo en el desarrollo e integración de la plataforma, conectando diseño mecánico, electrónica, firmware y herramientas de ensayo.",
+      "impact": "Disponemos de una base física operativa para evolucionar capacidades y registrar experimentos, con trazabilidad entre desarrollo, prueba funcional y validación pendiente.",
+      "technical": "El trabajo combina sistemas embebidos, control de motores, encoders, odometría, telemetría y sensores de distancia. La evolución hacia Physical AI explora cómo integrar inteligencia artificial con percepción y actuación física; existe una primera base de simulación preparada para contrastar modelos y robot.",
+      "validated": "Hay funcionamiento físico y pruebas funcionales documentadas de teleoperación y lectura del sensor frontal. Esta evidencia no equivale a una aceptación completa del control, la odometría o la autonomía.",
+      "research": "La percepción avanzada, la navegación, la autonomía y el control inteligente siguen en investigación. La simulación requiere todavía validación dinámica y contraste con el robot físico.",
+      "confidentiality": "Contrastado con documentación privada y el alcance autorizado por el titular. Solo se publica descripción funcional de alto nivel, sin CAD, esquemas, parámetros de control, revisiones, métricas privadas ni enlace al repositorio privado. No se atribuyen SLAM, ROS 2 ni autonomía avanzada implementados."
     },
     "en": {
-      "title": "BlueMonkey Robotics",
-      "strapline": "I am helping build an R&D initiative in Málaga focused on robotics as a service (RaaS), combining modular systems, AI perception and cooperation between robots.",
-      "context": "The project starts with real tasks faced by businesses and individuals to explore their automation through robotics.",
-      "problem": "Each application requires assessing autonomy, technical feasibility, operation and cost before proposing a service.",
-      "system": "The first development, Lucy, is an experimental rover intended to validate a reusable foundation, considering reliability, maintenance and cost.",
-      "contribution": "I am helping build BlueMonkey Robotics alongside Jeanpaulo, combining engineering, prototyping and applied artificial intelligence.",
-      "impact": "The initiative is in research and development; validating Lucy will inform future developments and applications.",
-      "confidentiality": "The summary is based on the public corporate website. Research directions and validation objectives are not presented as deployed services or demonstrated capabilities."
+      "title": "Lucy · BlueMonkey Robotics",
+      "subtitle": "Mobile robotics and experimentation towards Physical AI",
+      "strapline": "A working modular mobile robotics platform that provides an experimental foundation for new perception, control and autonomy capabilities.",
+      "context": "At BlueMonkey Robotics, we are developing our own experimental platform to connect mechanics, electronics and software with tasks in the physical world.",
+      "problem": "Research needs a reproducible platform for integrating components, observing behaviour and testing hypotheses through physical experiments.",
+      "system": "Lucy integrates a modular 3D-printed structure, embedded electronics and motion firmware. It combines teleoperation, encoder readings, odometry and supervision with front-facing sensing.",
+      "contribution": "I am helping build BlueMonkey Robotics and develop and integrate the platform, connecting mechanical design, electronics, firmware and test tools.",
+      "impact": "We have a working physical foundation for evolving capabilities and recording experiments, with traceability between development, functional testing and outstanding validation.",
+      "technical": "The work combines embedded systems, motor control, encoders, odometry, telemetry and distance sensors. Its development towards Physical AI explores the integration of artificial intelligence with physical perception and action; an initial simulation environment is prepared for comparing models with the robot.",
+      "validated": "Physical operation and functional tests of teleoperation and front sensor readings are documented. This evidence does not amount to complete acceptance of control, odometry or autonomy.",
+      "research": "Advanced perception, navigation, autonomy and intelligent control remain research directions. Simulation still requires dynamic validation and comparison with the physical robot.",
+      "confidentiality": "Checked against private documentation and the scope authorised by the owner. Only high-level functional information is published, without CAD, schematics, control parameters, revisions, private metrics or a private repository link. Implemented SLAM, ROS 2 and advanced autonomy are not claimed."
     }
   }
 }

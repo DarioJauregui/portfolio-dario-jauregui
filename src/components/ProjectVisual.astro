@@ -1,59 +1,17 @@
 ---
 import { withBase } from "../data/site";
+import type { PortfolioProject } from "../data/projects";
 
 interface Props {
   code: string;
   lang: "es" | "en";
   compact?: boolean;
-  media?:
-    | {
-        src: string;
-        width: number;
-        height: number;
-        alt: { es: string; en: string };
-        caption: { es: string; en: string };
-      }
-    | undefined;
+  media?: PortfolioProject["data"]["media"];
+  visual?: PortfolioProject["data"]["visual"];
 }
-const { code, lang, compact = false, media } = Astro.props;
-const diagrams = {
-  P001: {
-    es: ["Fuentes operativas", "Modelo común", "Productos y acceso"],
-    en: ["Operational sources", "Shared model", "Products and access"],
-  },
-  P002: {
-    es: ["Flujos en vivo", "API y contexto", "Pantalla continua"],
-    en: ["Live streams", "API and context", "Continuous display"],
-  },
-  P003: {
-    es: ["Calendario y contexto", "Predicción", "Escenarios y explicación"],
-    en: ["Calendar and context", "Forecast", "Scenarios and explanation"],
-  },
-  P004: {
-    es: ["Ficheros", "Reglas de conciliación", "Excepciones para revisión"],
-    en: ["Files", "Reconciliation rules", "Exceptions for review"],
-  },
-} as const;
-const captions = {
-  P001:
-    lang === "es"
-      ? "Del dato disperso al producto compartido"
-      : "From scattered data to a shared product",
-  P002:
-    lang === "es"
-      ? "Información viva preparada para ser entendida"
-      : "Live information made understandable",
-  P003:
-    lang === "es"
-      ? "Predicción, escenarios y explicación en un mismo flujo"
-      : "Forecasting, scenarios and explanation in one flow",
-  P004:
-    lang === "es"
-      ? "La revisión humana se concentra en las diferencias"
-      : "Human review focuses on differences",
-} as const;
-const diagram = diagrams[code as keyof typeof diagrams]?.[lang] ?? [code];
-const caption = captions[code as keyof typeof captions] ?? code;
+const { code, lang, compact = false, media, visual } = Astro.props;
+const diagram = visual?.steps[lang] ?? [];
+const caption = visual?.caption[lang] ?? "";
 ---
 
 {media ? (

@@ -16,8 +16,8 @@
 - Astro estático, TypeScript estricto y Tailwind CSS; JavaScript cliente mínimo.
 - Los hechos viven en `src/content/`, el perfil en `src/data/` y la interfaz en `src/i18n/`.
 - Toda entrada debe superar el esquema de `src/content.config.ts` y contener ES/EN equivalentes.
-- Featured: P001, P002, P003 y P004. Timeline: P005, P006, P007 y P008. Lab: P009 y P010.
-- El índice general ordena los diez proyectos correlativamente de P001 a P010; cada fila enlaza a una única ancla estable en la portada.
+- Featured: P010, P003, P001, P009, P002 y P004, según `featuredOrder`. Timeline: P005, P006, P007 y P008. Lab: P011.
+- El índice general mantiene los once proyectos correlativamente de P001 a P011; cada fila enlaza a una única ancla estable en la portada. Los códigos y las rutas existentes se conservan al cambiar de jerarquía.
 - Para añadir un proyecto, crea una entrada JSON, completa ambos idiomas, asígnale orden y ejecuta las comprobaciones. No cambies componentes para introducir datos editoriales.
 - Los case studies son artículos continuos y compactos: contexto, solución, funcionamiento, contribución, resultado e implementación técnica explicada en prosa. No recuperar las antiguas pantallas numeradas ni listas de palabras clave.
 - La home mantiene este orden: hero, índice general, proyectos destacados, proyectos profesionales, Lab, sobre mí, contacto.
@@ -30,6 +30,8 @@
 - Las restricciones editoriales y de confidencialidad permanecen en los datos y en `PUBLISHING_REVIEW.md`; nunca se muestran al visitante.
 - No usar métricas inventadas o decorativas. Las cifras aprobadas aparecen con tamaño moderado y contexto, una sola vez por pieza.
 - P003 es un MVP interno y proyecto aplicado. P005 debe acreditar el desarrollo externo de formularios. P008 y P009 no tienen afirmaciones de homologación, certificación o despliegue de seguridad.
+- P010 integra Lucy en BlueMonkey Robotics: distinguir pruebas funcionales, aceptación pendiente y Physical AI como investigación. No publicar imágenes ficticias, CAD, esquemas ni enlaces al repositorio privado.
+- P009 usa LoRa: estados autenticados, administración cifrada y OTA local por Wi-Fi. Las pruebas de software no acreditan validación física. P011 no debe añadir metodología, equipos o resultados sin confirmación documental.
 - Mantener `PUBLISHING_REVIEW.md` actualizado con cada recurso público.
 
 ## PDF y despliegue

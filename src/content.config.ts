@@ -12,6 +12,8 @@ const localeCopy = z.object({
   contribution: z.string().min(20),
   impact: z.string().min(20),
   technical: z.string().min(20).optional(),
+  validated: z.string().min(20).optional(),
+  research: z.string().min(20).optional(),
   confidentiality: z.string().min(12),
 });
 
@@ -26,6 +28,7 @@ const mediaItem = z.object({
 const projectSchema = z.object({
   code: z.string().regex(/^P\d{3}$/),
   order: z.number().int().positive(),
+  featuredOrder: z.number().int().positive().optional(),
   period: z.object({ es: z.string(), en: z.string() }),
   level: z.enum(["featured", "project", "lab"]),
   status: z.object({ es: z.string(), en: z.string() }),
@@ -37,6 +40,15 @@ const projectSchema = z.object({
   gallery: z.array(mediaItem).min(1).optional(),
   repository: z.url().optional(),
   website: z.url().optional(),
+  visual: z
+    .object({
+      steps: z.object({
+        es: z.array(z.string()).length(3),
+        en: z.array(z.string()).length(3),
+      }),
+      caption: z.object({ es: z.string().min(12), en: z.string().min(12) }),
+    })
+    .optional(),
   copy: z.object({ es: localeCopy, en: localeCopy }),
 });
 

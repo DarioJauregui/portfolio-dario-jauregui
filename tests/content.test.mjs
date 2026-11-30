@@ -22,13 +22,14 @@ test("project hierarchy matches the approved brief", () => {
     "P008",
     "P009",
     "P010",
+    "P011",
   ]);
   assert.deepEqual(
     entries
       .filter(({ level }) => level === "featured")
       .map(({ code }) => code)
       .sort(),
-    ["P001", "P002", "P003", "P004"],
+    ["P001", "P002", "P003", "P004", "P009", "P010"],
   );
   assert.deepEqual(
     entries
@@ -42,7 +43,7 @@ test("project hierarchy matches the approved brief", () => {
       .filter(({ level }) => level === "lab")
       .map(({ code }) => code)
       .sort(),
-    ["P009", "P010"],
+    ["P011"],
   );
   assert.deepEqual(
     entries.toSorted((a, b) => a.order - b.order).map(({ code }) => code),
@@ -57,7 +58,15 @@ test("project hierarchy matches the approved brief", () => {
       "P008",
       "P009",
       "P010",
+      "P011",
     ],
+  );
+  assert.deepEqual(
+    entries
+      .filter(({ level }) => level === "featured")
+      .toSorted((a, b) => a.featuredOrder - b.featuredOrder)
+      .map(({ code }) => code),
+    ["P010", "P003", "P001", "P009", "P002", "P004"],
   );
 });
 
@@ -88,6 +97,10 @@ test("Spanish and English contain equivalent project fields", () => {
   }
 
   for (const entry of entries.filter(({ level }) => level === "featured")) {
+    assert.ok(
+      entry.media || entry.visual,
+      `${entry.code} needs approved visual evidence`,
+    );
     for (const lang of ["es", "en"]) {
       assert.ok(
         entry.copy[lang].subtitle?.trim(),
@@ -99,6 +112,26 @@ test("Spanish and English contain equivalent project fields", () => {
       );
     }
   }
+  const lucy = entries.find(({ code }) => code === "P010");
+  assert.equal(
+    lucy.media,
+    undefined,
+    "Lucy has no authorised public photograph",
+  );
+  assert.equal(lucy.repository, undefined, "Lucy's repository is private");
+  for (const entry of entries.filter(({ code }) =>
+    ["P009", "P010"].includes(code),
+  ))
+    for (const lang of ["es", "en"]) {
+      assert.ok(
+        entry.copy[lang].validated?.trim(),
+        `${entry.code}.${lang}.validated`,
+      );
+      assert.ok(
+        entry.copy[lang].research?.trim(),
+        `${entry.code}.${lang}.research`,
+      );
+    }
 });
 
 test("approved metrics and collaboration wording are preserved", () => {

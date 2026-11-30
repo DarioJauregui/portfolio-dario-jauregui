@@ -1,6 +1,7 @@
 {
   "code": "P002",
   "order": 2,
+  "featuredOrder": 5,
   "period": { "es": "2026", "en": "2026" },
   "level": "featured",
   "status": {

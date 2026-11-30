@@ -1,14 +1,14 @@
 ---
-import type { CollectionEntry } from "astro:content";
+import type { PortfolioProject } from "../data/projects";
 import { profile } from "../data/profile";
 import { site, withBase } from "../data/site";
 import { ui, type Locale } from "../i18n/ui";
 
 interface Props {
   lang: Locale;
-  featured: CollectionEntry<"projects">[];
-  timeline: CollectionEntry<"projects">[];
-  lab: CollectionEntry<"lab">[];
+  featured: PortfolioProject[];
+  timeline: PortfolioProject[];
+  lab: PortfolioProject[];
 }
 
 const { lang, featured, timeline, lab } = Astro.props;
@@ -18,20 +18,6 @@ const featuredGroups = featured.map((project) => [project]);
 const projectIndex = [...featured, ...timeline, ...lab].sort(
   (a, b) => a.data.order - b.data.order,
 );
-const evidence = {
-  P001:
-    lang === "es"
-      ? "≈ 7 áreas de negocio · ≈ 20 paneles"
-      : "≈ 7 business areas · ≈ 20 dashboards",
-  P003:
-    lang === "es"
-      ? "WAPE 9,3 % · mejora ≈ 45,8 % · valoración 4,5/5"
-      : "9.3% WAPE · ≈ 45.8% improvement · 4.5/5 rating",
-  P004:
-    lang === "es"
-      ? "> 10 jornadas de trabajo ahorradas al mes"
-      : "> 10 working days saved each month",
-} as const;
 ---
 
 <main class="print-portfolio">
@@ -58,7 +44,7 @@ const evidence = {
       <span>{lang === "es" ? "ÍNDICE" : "INDEX"}</span>
       <h2>{t.projects}</h2>
     </header>
-    <p class="print-index-intro">{t.projectCount}</p>
+    <p class="print-index-intro">{t.projectCount(projectIndex.length)}</p>
     <ol class="print-index print-index--all">
       {projectIndex.map(({ data }) => (
         <li>
@@ -79,7 +65,6 @@ const evidence = {
     <section class="print-page print-projects-page">
       {group.map(({ data }) => {
         const copy = data.copy[lang];
-        const result = evidence[data.code as keyof typeof evidence];
         return (
           <article class="print-project">
             <header class="print-project-header">
@@ -92,7 +77,6 @@ const evidence = {
             <h2>{copy.title}</h2>
             <p class="print-subtitle">{copy.subtitle}</p>
             <p class="print-deck">{copy.strapline}</p>
-            {result && <p class="print-evidence">{result}</p>}
             {data.media && (
               <figure
                 class:list={[
@@ -127,6 +111,22 @@ const evidence = {
                 <p>{copy.impact}</p>
               </div>
             </div>
+            {(copy.validated || copy.research) && (
+              <div class="print-story print-validation">
+                {copy.validated && (
+                  <div>
+                    <h3>{t.validated}</h3>
+                    <p>{copy.validated}</p>
+                  </div>
+                )}
+                {copy.research && (
+                  <div>
+                    <h3>{t.research}</h3>
+                    <p>{copy.research}</p>
+                  </div>
+                )}
+              </div>
+            )}
             <div class="print-flow" aria-label={t.architecture}>
               {data.architecture[lang].map((step, index) => (
                 <span>
@@ -146,6 +146,12 @@ const evidence = {
                 <a href={data.repository}>
                   {data.repository.replace("https://", "")}
                 </a>
+              </p>
+            )}
+            {data.website && (
+              <p class="print-repository">
+                <b>{t.projectWebsite}</b> ·{" "}
+                <a href={data.website}>{new URL(data.website).hostname}</a>
               </p>
             )}
           </article>
@@ -181,7 +187,7 @@ const evidence = {
           <span>{data.code}</span>
           <h3>{data.copy[lang].title}</h3>
           <p>{data.copy[lang].strapline}</p>
-          {data.website && <p>{data.copy[lang].system}</p>}
+          <p>{data.copy[lang].system}</p>
           <small>{data.architecture[lang].join(" · ")}</small>
           {data.website && (
             <p class="print-project-website">

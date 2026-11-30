@@ -1,6 +1,6 @@
 export const site = {
   name: "Darío Jáuregui",
-  role: "AI, Data & Automation Engineer",
+  role: "AI, Robotics, Data & Automation Engineer",
   email: "dariojauregui4@gmail.com",
   linkedin: "https://www.linkedin.com/in/dariojauregui/",
   github: "https://github.com/DarioJauregui",

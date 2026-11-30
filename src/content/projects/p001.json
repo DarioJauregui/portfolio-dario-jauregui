@@ -1,6 +1,7 @@
 {
   "code": "P001",
   "order": 1,
+  "featuredOrder": 3,
   "period": { "es": "2024 - Actualidad", "en": "2024 - Present" },
   "level": "featured",
   "status": {

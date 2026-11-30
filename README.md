@@ -1,6 +1,6 @@
 # Portfolio de Darío Jáuregui
 
-Portfolio profesional bilingüe de Darío Jáuregui, AI, Data & Automation Engineer. Un índice editorial permite recorrer diez proyectos en la portada y profundizar en cuatro casos de estudio; los portfolios PDF se generan desde la misma fuente.
+Portfolio profesional bilingüe de Darío Jáuregui, AI, Robotics, Data & Automation Engineer. Un índice editorial permite recorrer once proyectos y profundizar en seis casos de estudio, equilibrando robótica, IA aplicada, sistemas embebidos y productos de datos. Los portfolios PDF se generan desde la misma fuente.
 
 ## Stack
 
@@ -35,10 +35,12 @@ npm run ci          # Validación completa, enlaces y navegación
 ## Contenido
 
 - `src/content/projects/`: proyectos destacados y timeline profesional.
-- `src/content/lab/`: prototipos y proyecto educativo.
+- `src/content/lab/`: Lucy, LoraRainSensor y el proyecto BCI. La colección de origen se conserva; `level` controla su profundidad y `featuredOrder` la selección editorial.
 - `src/content.config.ts`: esquema obligatorio compartido.
 - `src/i18n/`: textos de interfaz ES/EN.
 - `src/data/`: presentación personal, enlaces y configuración editorial.
+
+Los códigos P001–P010 conservan sus anclas y rutas. P011 identifica el TFG sobre una interfaz cerebro-computadora RSVP. La portada y la impresión comparten la selección de `src/data/projects.ts`; los diagramas se definen en el contenido. Las cuestiones editoriales pendientes se recogen en `PUBLISHING_REVIEW.md`.
 
 Para añadir un proyecto, duplica una entrada JSON de la colección adecuada, completa ES y EN, conserva un `code` único y ejecuta `npm run check` y `npm run test`. Los componentes no deben contener hechos de proyecto.
 

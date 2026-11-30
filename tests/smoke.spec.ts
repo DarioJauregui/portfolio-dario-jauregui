@@ -8,9 +8,13 @@ test("home, language and selected work are navigable", async ({ page }) => {
   );
   await page.goto("es/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Darío");
-  await expect(page.locator(".project-index-list a")).toHaveCount(10);
+  await expect(page.locator(".project-index-list a")).toHaveCount(11);
   await expect(page.locator("body")).not.toContainText(/[←→↑↓↗↘↖↙]/);
-  await expect(page.locator(".featured-card")).toHaveCount(4);
+  await expect(page.locator(".featured-card")).toHaveCount(6);
+  await expect(page.locator(".featured-card").first()).toHaveAttribute(
+    "id",
+    "p010",
+  );
   await expect(page.locator(".project-row-details")).toHaveCount(4);
   const firstProfessionalProject = page.locator(".project-row-details").first();
   await firstProfessionalProject.locator("summary").click();
@@ -45,7 +49,7 @@ test("home, language and selected work are navigable", async ({ page }) => {
   await expect(
     page.getByText("Featured projects", { exact: true }),
   ).toBeVisible();
-  await expect(page.locator(".project-index-list a")).toHaveCount(10);
+  await expect(page.locator(".project-index-list a")).toHaveCount(11);
   await expect(
     page.getByText("Professional projects", { exact: true }),
   ).toBeVisible();
@@ -53,7 +57,7 @@ test("home, language and selected work are navigable", async ({ page }) => {
   expect(errors).toEqual([]);
 });
 
-for (const code of ["p001", "p002", "p003", "p004"]) {
+for (const code of ["p001", "p002", "p003", "p004", "p009", "p010"]) {
   test(`${code} case study and print routes respond`, async ({
     page,
     request,
@@ -71,6 +75,17 @@ for (const code of ["p001", "p002", "p003", "p004"]) {
       "Límites de publicación",
     );
     await expect(page.locator("body")).not.toContainText("Internal safe");
+    if (code === "p009" || code === "p010") {
+      await expect(page.locator("#validation-title")).toBeVisible();
+      await expect(page.locator(".case-validation > div")).toHaveCount(2);
+    }
+    if (code === "p010") {
+      await expect(page.locator(".case-repository-link")).toHaveAttribute(
+        "href",
+        "https://bluemonkeyrobotics.com/",
+      );
+      await expect(page.locator("main img")).toHaveCount(0);
+    }
     if (code === "p001")
       await expect(page.locator(".case-gallery img")).toHaveCount(2);
     if (code === "p003")

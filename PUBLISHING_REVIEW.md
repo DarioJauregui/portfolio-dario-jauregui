@@ -1,10 +1,22 @@
 # Revisión de publicación
 
-Fecha de revisión: 26 de octubre de 2026.
+Fecha de revisión: 30 de noviembre de 2026.
 
-P010 se presenta como **BlueMonkey Robotics**, iniciativa de I+D en robótica como servicio, modularidad, percepción con IA y cooperación entre robots. Lucy se describe como rover experimental planteado para validar una base reutilizable; no se atribuyen capacidades probadas ni servicios desplegados. Se omite la vertiente educativa del resumen del portfolio.
+## Alcance editorial contrastado
 
-Fuente: web corporativa pública, revisada el 26 de octubre de 2026 mediante `https://bluemonkeyrobotics-web.netlify.app/`, acceso alternativo del mismo sitio. El enlace público del portfolio usa su dominio canónico `https://bluemonkeyrobotics.com/`; el dominio propio reinicia la conexión en la red de revisión. No se incorporan imágenes ni recursos externos nuevos.
+- **Perfil:** formación en Ingeniería Electrónica, Robótica y Mecatrónica, robótica y automatización industrial avanzada y especialización en IA, contrastadas con el CV local y la actualización del titular. No se publican teléfono, CV original ni datos personales adicionales.
+- **P010 / Lucy:** se contrasta el README remoto y la documentación de simulación el 30/11/2026. Plataforma física operativa, con pruebas funcionales documentadas de teleoperación y sensor frontal; no se declara aceptación completa de control, odometría o autonomía. Physical AI, percepción avanzada, navegación y control inteligente son líneas de investigación. La simulación preparada aún requiere validación dinámica. La fuente privada solo se usa para contrastar el resumen autorizado: no se publica su enlace, CAD, esquemas, parámetros, revisiones, métricas ni capturas. Se mantiene el enlace público a `https://bluemonkeyrobotics.com/` y se omite la vertiente educativa.
+- **P009 / LoraRainSensor:** README, protocolo y validación de [la fuente pública](https://github.com/DarioJauregui/lora-rain-sensor) revisados el 30/11/2026. Estados y confirmaciones autenticados; administración cifrada con AES-GCM. OTA es local mediante el Wi-Fi de cada placa, no por LoRa. Las pruebas automáticas verifican software; campo, consumo, enlace y actuador mantienen aceptación física pendiente. No se afirma certificación ni industrialización.
+- **P008:** el brief local confirma baliza, detección y avisos sonoros y luminosos. Se refuerza la integración electrónica sin añadir protocolo, alcance, sensores concretos ni garantías de seguridad.
+- **P011 / BCI:** el titular y el CV local confirman el TFG RSVP orientado a controlar dispositivos. El resumen se limita a procesamiento de señales, interacción humano-máquina e integración física, sin eficacia clínica ni ensayos con usuarios atribuidos.
+
+## Pendiente del titular
+
+- P011: año del TFG, memoria o referencia autorizada, señales y equipo de adquisición, selección/clasificación RSVP, dispositivo controlado y alcance de las pruebas y resultados.
+- P010: fotografías propias autorizadas cuando estén disponibles. Hasta entonces se usa exclusivamente un diagrama funcional; no hay robots de stock ni imágenes generadas.
+- Nuevos resultados físicos de Lucy y LoraRainSensor deben acreditarse antes de ampliar las afirmaciones públicas.
+
+La selección destacada tiene seis casos: P010, P003, P001, P009, P002 y P004. El índice mantiene códigos estables P001–P011 y no renumera trabajos ya compartidos. Web y PDF usan la misma fuente; no se añaden filtros ni JavaScript cliente.
 
 ## Recursos públicos
 
@@ -17,7 +29,7 @@ Fuente: web corporativa pública, revisada el 26 de octubre de 2026 mediante `ht
 | `public/media/p001-terraldata-roles.webp`        | `Assets/raw/TerralData/RolesTerralData.png`       | P001                       | Recorte sin pixelado centrado en el selector de rol y las opciones de cuenta. La cabecera con nombre y correo corporativo queda fuera del derivado. WebP 329 × 256 sin metadatos de origen.                                                                  |
 | `public/media/p002-live-operations-display.webp` | `Assets/raw/PantallaLiveData.png`                 | P002                       | Display completo con cabecera, gráficos y mapa. Pixelado irreversible limitado a código y valores de servicio, tiempos, demanda, producción y balance, fechas puntuales y números asociados a marcadores del mapa. WebP 1920 × 1021 sin metadatos de origen. |
 | `public/media/p003-metro-scenario-studio.webp`   | Repositorio público `project-MetroScenarioStudio` | P003                       | Captura completa ya publicada por el autor en GitHub. El repositorio declara que no contiene datos internos de explotación, credenciales ni ficheros brutos. WebP 2479 × 1336 sin metadatos de origen.                                                       |
-| Diagramas y visuales CSS                         | Arquitecturas del brief definitivo                | P004, P009 y P010          | Recreaciones abstractas basadas en flujos funcionales; no reconstruyen infraestructura.                                                                                                                                                                      |
+| Diagramas y visuales CSS                         | Datos editoriales y fuentes revisadas             | P004, P009, P010 y P011    | Flujos funcionales abstractos; no reconstruyen infraestructura ni la forma física de Lucy.                                                                                                                                                                   |
 | Dos PDF en `public/downloads/`                   | Contenido estructurado del sitio                  | Portfolio ES/EN            | Generados automáticamente desde las mismas fuentes y con los derivados saneados.                                                                                                                                                                             |
 
 ## Recursos locales omitidos

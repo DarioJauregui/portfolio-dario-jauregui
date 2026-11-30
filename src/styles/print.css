@@ -182,7 +182,7 @@ a {
 }
 
 .print-index--all {
-  grid-template-rows: repeat(5, auto);
+  grid-template-rows: repeat(6, auto);
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
   gap: 0 10mm;
@@ -289,15 +289,6 @@ a {
   line-height: 1.4;
 }
 
-.print-evidence {
-  margin: 0 0 2.5mm;
-  padding-left: 2.5mm;
-  border-left: 0.6mm solid #6d130e;
-  color: #6d130e;
-  font-size: 7pt;
-  font-weight: 700;
-}
-
 .print-project-media {
   margin: 4mm 0;
   break-inside: avoid;
@@ -329,6 +320,10 @@ a {
   margin: 0;
   font-size: 6.8pt;
   line-height: 1.4;
+}
+
+.print-validation {
+  margin-top: 4mm;
 }
 
 .print-flow {
@@ -446,6 +441,10 @@ a {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8mm;
+}
+
+.print-lab:has(> :only-child) {
+  grid-template-columns: 1fr;
 }
 
 .print-lab article {

@@ -1,11 +1,11 @@
 ---
-import { getCollection } from "astro:content";
 import ArchitectureFlow from "../../components/ArchitectureFlow.astro";
 import FeaturedCard from "../../components/FeaturedCard.astro";
 import SectionHeader from "../../components/SectionHeader.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { profile } from "../../data/profile";
+import { getPortfolio } from "../../data/projects";
 import { site, withBase } from "../../data/site";
 import { ui, type Locale } from "../../i18n/ui";
 
@@ -15,18 +15,7 @@ export function getStaticPaths() {
 
 const lang = Astro.params.lang as Locale;
 const t = ui[lang];
-const allProjects = await getCollection("projects");
-const labEntries = await getCollection("lab");
-const featured = allProjects
-  .filter(({ data }) => data.level === "featured")
-  .sort((a, b) => a.data.order - b.data.order);
-const timeline = allProjects
-  .filter(({ data }) => data.level === "project")
-  .sort((a, b) => a.data.order - b.data.order);
-const lab = labEntries.sort((a, b) => a.data.order - b.data.order);
-const projectIndex = [...allProjects, ...labEntries].sort(
-  (a, b) => a.data.order - b.data.order,
-);
+const { entries: projectIndex, featured, timeline, lab } = await getPortfolio();
 const p = profile[lang];
 const portfolioUrl = withBase(
   `/downloads/dario-jauregui-portfolio-${lang}.pdf`,
@@ -50,6 +39,9 @@ const portfolioUrl = withBase(
           <a class="arrow-link" href="#projects">
             {t.viewWork}
           </a>
+          <a class="text-link hero-robotics-link" href="#p010">
+            {t.roboticsWork}
+          </a>
         </div>
       </div>
     </section>
@@ -61,7 +53,7 @@ const portfolioUrl = withBase(
     >
       <header class="project-index-head">
         <h2 id="project-index-title">{t.projects}</h2>
-        <p>{t.projectCount}</p>
+        <p>{t.projectCount(projectIndex.length)}</p>
       </header>
       <ol class="project-index-list">
         {projectIndex.map(({ data }) => (
@@ -89,8 +81,8 @@ const portfolioUrl = withBase(
         title={t.selected}
         intro={
           lang === "es"
-            ? "Una selección de productos donde datos, software y decisiones de ingeniería se convierten en herramientas reales."
-            : "A selection of products where data, software and engineering decisions become practical tools."
+            ? "Robótica móvil, inteligencia artificial, sistemas embebidos y productos de datos. Cada caso distingue su estado de desarrollo y lo comprobado."
+            : "Mobile robotics, artificial intelligence, embedded systems and data products. Each case explains its development stage and verified scope."
         }
       />
       <div class="featured-grid">
@@ -166,8 +158,8 @@ const portfolioUrl = withBase(
         title={t.lab}
         intro={
           lang === "es"
-            ? "Prototipos para seguir aprendiendo donde el software se encuentra con sensores, electrónica y mecanismos."
-            : "Prototypes for continued learning where software meets sensors, electronics and mechanisms."
+            ? "Otros trabajos que conectan electrónica, procesamiento de señales e interacción con el entorno físico."
+            : "Further work connecting electronics, signal processing and interaction with the physical world."
         }
       />
       <div class="lab-grid">
@@ -181,7 +173,7 @@ const portfolioUrl = withBase(
               </div>
               <h3>{copy.title}</h3>
               <p>{copy.strapline}</p>
-              {data.website && <p>{copy.system}</p>}
+              <p>{copy.system}</p>
               <ArchitectureFlow
                 steps={data.architecture[lang]}
                 compact

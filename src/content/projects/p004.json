@@ -1,6 +1,17 @@
 {
   "code": "P004",
   "order": 4,
+  "featuredOrder": 6,
+  "visual": {
+    "steps": {
+      "es": ["Ficheros", "Reglas de conciliación", "Excepciones para revisión"],
+      "en": ["Files", "Reconciliation rules", "Exceptions for review"]
+    },
+    "caption": {
+      "es": "La revisión humana se concentra en las diferencias",
+      "en": "Human review focuses on differences"
+    }
+  },
   "period": { "es": "2025", "en": "2025" },
   "level": "featured",
   "status": {
@@ -31,7 +42,7 @@
       "subtitle": "Automatización y gestión de excepciones",
       "strapline": "Una solución compleja desarrollada junto al departamento Financiero para convertir conciliaciones manuales en revisión de excepciones.",
       "context": "La comprobación requería comparar manualmente documentos y ficheros procedentes de varias fuentes y formatos.",
-      "problem": "Las diferencias de estructura consumían más de diez jornadas de trabajo al mes y aumentaban el esfuerzo de seguimiento.",
+      "problem": "Las diferencias de estructura y los múltiples criterios de cruce alargaban la revisión y dificultaban seguir cada discrepancia.",
       "system": "A partir de sesiones de trabajo con el departamento Financiero, traduje casuísticas económicas y operativas en reglas verificables. El sistema ingiere Excel, CSV y XLS, normaliza registros, concilia movimientos y prepara las excepciones para revisión.",
       "contribution": "Trabajé estrechamente con el departamento Financiero para comprender el proceso, contrastar cada casuística y desarrollar de extremo a extremo una solución compleja que el equipo pudiera revisar y utilizar con confianza.",
       "impact": "Ahorra más de diez jornadas de trabajo cada mes y convierte una comparación manual exhaustiva en un proceso repetible centrado en diferencias.",
@@ -43,7 +54,7 @@
       "subtitle": "Automation and exception management",
       "strapline": "A complex solution developed with the Finance team to turn manual reconciliation into exception-led review.",
       "context": "The check required manual comparison of documents and files arriving from several sources and in different formats.",
-      "problem": "Structural differences consumed more than ten working days every month and increased the effort needed to follow up discrepancies.",
+      "problem": "Structural differences and multiple matching criteria prolonged reviews and made each discrepancy harder to follow up.",
       "system": "Through working sessions with the Finance team, I translated financial and operational edge cases into verifiable rules. The system ingests Excel, CSV and XLS files, normalises records, reconciles movements and prepares exceptions for review.",
       "contribution": "I worked closely with the Finance team to understand the process, validate each edge case and develop an end-to-end complex solution the team could review and use with confidence.",
       "impact": "It saves more than ten working days every month and turns exhaustive manual comparison into a repeatable, exception-led process.",

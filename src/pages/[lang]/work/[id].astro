@@ -1,20 +1,18 @@
 ---
-import { getCollection, type CollectionEntry } from "astro:content";
 import ArchitectureFlow from "../../../components/ArchitectureFlow.astro";
 import ProjectVisual from "../../../components/ProjectVisual.astro";
 import SiteHeader from "../../../components/SiteHeader.astro";
 import { withBase } from "../../../data/site";
+import { getPortfolio, type PortfolioProject } from "../../../data/projects";
 import { ui, type Locale } from "../../../i18n/ui";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 
 interface Props {
-  project: CollectionEntry<"projects">;
+  project: PortfolioProject;
 }
 
 export async function getStaticPaths() {
-  const projects = (await getCollection("projects")).filter(
-    ({ data }) => data.level === "featured",
-  );
+  const { featured: projects } = await getPortfolio();
   return ["es", "en"].flatMap((lang) =>
     projects.map((project) => ({
       params: { lang, id: project.data.code.toLowerCase() },
@@ -28,9 +26,7 @@ const lang = Astro.params.lang as Locale;
 const data = project.data;
 const copy = data.copy[lang];
 const t = ui[lang];
-const featured = (await getCollection("projects"))
-  .filter(({ data }) => data.level === "featured")
-  .sort((a, b) => a.data.order - b.data.order);
+const { featured } = await getPortfolio();
 const currentIndex = featured.findIndex(
   ({ data: item }) => item.code === data.code,
 );
@@ -72,12 +68,18 @@ const seoTitle = [copy.title, copy.subtitle].filter(Boolean).join(" - ");
                 : "Code and documentation on GitHub"}
             </a>
           )}
+          {data.website && (
+            <a class="case-repository-link" href={data.website} rel="external">
+              {t.projectWebsite}
+            </a>
+          )}
         </div>
         <ProjectVisual
           code={data.code}
           lang={lang}
           compact
           media={data.media}
+          visual={data.visual}
         />
       </div>
     </header>
@@ -156,6 +158,29 @@ const seoTitle = [copy.title, copy.subtitle].filter(Boolean).join(" - ");
           <p class="case-result">{copy.impact}</p>
         </div>
       </section>
+
+      {(copy.validated || copy.research) && (
+        <section
+          class="case-article-section"
+          aria-labelledby="validation-title"
+        >
+          <h2 id="validation-title">{t.validation}</h2>
+          <div class="case-prose case-validation">
+            {copy.validated && (
+              <div>
+                <h3>{t.validated}</h3>
+                <p>{copy.validated}</p>
+              </div>
+            )}
+            {copy.research && (
+              <div>
+                <h3>{t.research}</h3>
+                <p>{copy.research}</p>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {copy.technical && (
         <section

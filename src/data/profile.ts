@@ -1,14 +1,14 @@
 export const profile = {
   es: [
-    "Soy ingeniero de datos y automatización, especializado en convertir problemas operativos complejos en productos de datos, automatización e inteligencia artificial que funcionan en entornos reales.",
-    "Trabajo de extremo a extremo: entiendo el proceso, organizo la información, diseño la arquitectura y desarrollo las herramientas necesarias para que cada solución sea útil, mantenible y pueda evolucionar.",
-    "Mi perfil combina software, análisis de datos, inteligencia artificial aplicada y sistemas físicos. Me interesa especialmente construir soluciones claras y fiables que ayuden a otras personas a tomar mejores decisiones y trabajar con menos fricción.",
-    "También coimpulso BlueMonkey Robotics, una iniciativa de I+D en robótica modular, cooperación entre robots e IA aplicada.",
+    "Soy ingeniero en Electrónica, Robótica y Mecatrónica, especializado en inteligencia artificial. Combino software, datos y sistemas físicos para desarrollar soluciones tecnológicas completas.",
+    "Mi formación incluye robótica y automatización industrial avanzada. En el ámbito profesional desarrollo productos de datos, aplicaciones e integraciones para procesos industriales y ferroviarios.",
+    "Abordo el proyecto de extremo a extremo: entender la necesidad, diseñar la arquitectura, desarrollar e integrar sus componentes, validar su funcionamiento y mantener la solución.",
+    "Coimpulso BlueMonkey Robotics, donde desarrollo robótica móvil experimental e investigo la integración de IA con sistemas físicos. Este trabajo conecta diseño mecánico, electrónica, firmware y experimentación.",
   ],
   en: [
-    "I am a data and automation engineer who turns complex operational problems into data, automation and applied AI products that work in real environments.",
-    "I work end to end: understanding the process, organising the information, designing the architecture and building the tools needed to make each solution useful, maintainable and ready to evolve.",
-    "My work brings together software, data analysis, applied artificial intelligence and physical systems. I am especially interested in building clear, reliable solutions that help people make better decisions and work with less friction.",
-    "I am also helping build BlueMonkey Robotics, an R&D initiative exploring modular robotics, cooperation between robots and applied AI.",
+    "I am an Electronics, Robotics and Mechatronics engineer specialising in artificial intelligence. I combine software, data and physical systems to develop complete technical solutions.",
+    "My training includes robotics and advanced industrial automation. Professionally, I develop data products, applications and integrations for industrial and railway processes.",
+    "I work across the full project: understanding the need, designing the architecture, developing and integrating its components, validating operation and maintaining the solution.",
+    "I am helping build BlueMonkey Robotics, developing experimental mobile robotics and exploring the integration of AI with physical systems. This work connects mechanical design, electronics, firmware and experimentation.",
   ],
 } as const;

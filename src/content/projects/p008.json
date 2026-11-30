@@ -3,7 +3,7 @@
   "order": 8,
   "period": { "es": "2025", "en": "2025" },
   "level": "project",
-  "status": { "es": "Sistema preventivo", "en": "Preventive system" },
+  "status": { "es": "Prototipo preventivo", "en": "Preventive prototype" },
   "architecture": {
     "es": [
       "Detección de proximidad",
@@ -21,21 +21,21 @@
   "copy": {
     "es": {
       "title": "Alarma anticolisión para vehículo bimodal",
-      "strapline": "Un sistema preventivo concebido para advertir del riesgo durante la circulación de un vehículo de mantenimiento.",
+      "strapline": "Integración electrónica de detección de proximidad y avisos físicos para un vehículo de mantenimiento ferroviario.",
       "context": "La circulación de vehículos de mantenimiento por infraestructura ferroviaria exige reforzar la percepción del entorno.",
       "problem": "El proyecto exploró una advertencia temprana y comprensible ante una posible situación de proximidad.",
-      "system": "El concepto combina detección mediante baliza con avisos sonoros y luminosos para apoyar una respuesta preventiva.",
-      "contribution": "Participé en el diseño del principio de detección y de la lógica de aviso orientada a un prototipo preventivo.",
+      "system": "El prototipo integra detección mediante baliza, comunicación entre dispositivos y una lógica que activa avisos sonoros y luminosos ante una situación de proximidad.",
+      "contribution": "Participé en el diseño del principio de detección, la integración de dispositivos y la lógica de activación de los avisos físicos.",
       "impact": "El trabajo permitió materializar y evaluar el principio técnico de alerta.",
       "confidentiality": "Se presenta como sistema preventivo; no se afirma certificación, homologación ni despliegue de seguridad."
     },
     "en": {
       "title": "Anti-collision alert for a bimodal vehicle",
-      "strapline": "A preventive system conceived to warn of risk while a maintenance vehicle is moving through rail infrastructure.",
+      "strapline": "Electronic integration of proximity detection and physical alerts for a railway maintenance vehicle.",
       "context": "Operating maintenance vehicles on rail infrastructure makes situational awareness especially important.",
       "problem": "The project explored an early and understandable warning for a potential proximity situation.",
-      "system": "The concept combines beacon-based detection with audible and visual warnings to support a preventive response.",
-      "contribution": "I contributed to the detection principle and warning logic for a preventive prototype.",
+      "system": "The prototype integrates beacon-based detection, communication between devices and logic that activates audible and visual warnings in a proximity situation.",
+      "contribution": "I contributed to the detection principle, device integration and the logic that activates physical warnings.",
       "impact": "The work made it possible to materialise and assess the technical alert principle.",
       "confidentiality": "It is presented as a preventive system; no certification, approval or safety deployment is claimed."
     }

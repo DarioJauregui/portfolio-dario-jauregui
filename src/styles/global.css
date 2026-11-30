@@ -201,6 +201,12 @@ a {
   margin-top: 1.7rem;
 }
 
+.hero-robotics-link {
+  display: flex;
+  width: fit-content;
+  font-size: 0.9rem;
+}
+
 .arrow-link::after,
 .text-link::after,
 .case-repository-link::after,
@@ -509,6 +515,11 @@ a {
   line-height: 1.6;
 }
 
+.featured-copy > .featured-status {
+  margin-top: 0.6rem;
+  font: 500 0.7rem/1.5 var(--font-mono);
+}
+
 .text-link {
   margin-top: 1rem;
 }
@@ -638,6 +649,11 @@ a {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(2rem, 5vw, 4rem);
+}
+
+.lab-grid:has(> :only-child) {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 54rem;
 }
 
 .lab-card {
@@ -938,6 +954,24 @@ a {
 .case-technical p {
   margin: 0;
   color: var(--color-muted);
+}
+
+.case-validation {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.case-validation h3 {
+  margin: 0 0 0.5rem;
+  color: var(--color-accent);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.case-validation p {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.7;
 }
 
 .next-project {

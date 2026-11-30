@@ -1,0 +1,43 @@
+{
+  "code": "P011",
+  "order": 11,
+  "period": { "es": "TFG", "en": "Degree project" },
+  "level": "lab",
+  "status": { "es": "Proyecto académico", "en": "Academic project" },
+  "architecture": {
+    "es": [
+      "Estímulos RSVP",
+      "Procesamiento de señales",
+      "Selección de órdenes",
+      "Dispositivo electrónico"
+    ],
+    "en": [
+      "RSVP stimuli",
+      "Signal processing",
+      "Command selection",
+      "Electronic device"
+    ]
+  },
+  "copy": {
+    "es": {
+      "title": "Interfaz cerebro-computadora RSVP",
+      "strapline": "Trabajo de Fin de Grado sobre una interfaz cerebro-computadora para facilitar el control de dispositivos electrónicos a personas con movilidad reducida.",
+      "context": "El proyecto aborda la interacción con dispositivos para personas con movilidad reducida desde la ingeniería electrónica y el procesamiento de señales.",
+      "problem": "Explorar una vía de selección de órdenes que facilite la interacción con dispositivos electrónicos sin depender de los controles convencionales.",
+      "system": "La interfaz utiliza RSVP para la selección de órdenes y conecta procesamiento de señales, interacción humano-máquina y control de dispositivos.",
+      "contribution": "Desarrollé la interfaz como Trabajo de Fin de Grado, combinando procesamiento de señales e integración de sistemas físicos.",
+      "impact": "El trabajo conecta electrónica e interacción humano-máquina en una aplicación orientada a accesibilidad.",
+      "confidentiality": "Se publica únicamente lo confirmado por el autor y su CV. No se atribuyen hardware, clasificador, métricas, ensayos con usuarios ni eficacia clínica. Año, adquisición, metodología y resultados pendientes de documentación."
+    },
+    "en": {
+      "title": "RSVP brain-computer interface",
+      "strapline": "Undergraduate project on a brain-computer interface intended to help people with reduced mobility control electronic devices.",
+      "context": "The project addresses interaction with devices for people with reduced mobility through electronics engineering and signal processing.",
+      "problem": "Explore a command selection method that supports interaction with electronic devices without relying on conventional controls.",
+      "system": "The interface uses RSVP for command selection, connecting signal processing, human-machine interaction and device control.",
+      "contribution": "I developed the interface as my undergraduate final project, combining signal processing and integration with physical systems.",
+      "impact": "The work connects electronics and human-machine interaction in an accessibility-oriented application.",
+      "confidentiality": "Only information confirmed by the author and CV is published. No hardware, classifier, metrics, user testing or clinical effectiveness is claimed. Year, acquisition, methodology and results await documentation."
+    }
+  }
+}
