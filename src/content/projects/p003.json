@@ -2,7 +2,10 @@
   "code": "P003",
   "order": 3,
   "featuredOrder": 2,
-  "period": { "es": "2026", "en": "2026" },
+  "period": {
+    "es": "2026",
+    "en": "2026"
+  },
   "level": "featured",
   "status": {
     "es": "MVP interno y TFM aplicado",
@@ -25,17 +28,17 @@
   "architecture": {
     "es": [
       "Datos y contexto",
-      "Features y validación temporal",
-      "HGBR Poisson",
-      "MLflow y artefactos",
+      "Preparación y evaluación",
+      "Modelo de demanda",
+      "Trazabilidad",
       "API y escenarios",
       "Interfaz y monitorización"
     ],
     "en": [
       "Data and context",
-      "Features and temporal validation",
-      "Poisson HGBR",
-      "MLflow and artifacts",
+      "Preparation and evaluation",
+      "Demand model",
+      "Traceability",
       "API and scenarios",
       "Interface and monitoring"
     ]
@@ -47,11 +50,10 @@
       "strapline": "Un MVP para anticipar demanda diaria, explicar el resultado y explorar escenarios futuros.",
       "context": "La planificación dispone de históricos, pero necesita anticipar cambios bajo condiciones futuras de calendario, meteorología, eventos y servicio.",
       "problem": "Era necesario combinar fuentes heterogéneas, evitar fugas temporales y presentar predicciones comprensibles en una herramienta utilizable.",
-      "system": "Construí datos y features, entrenamiento y evaluación temporal, inferencia mediante API y una interfaz what-if con SHAP, historial y trazabilidad.",
-      "contribution": "Diseñé e implementé el pipeline, el modelo, la validación temporal, el motor de escenarios, la API, la interfaz y el entorno reproducible.",
+      "system": "Construí una herramienta que combina predicción de demanda, explicación de resultados y exploración de escenarios en una interfaz con historial.",
+      "contribution": "Desarrollé el proyecto completo de forma individual: preparación de datos, modelo, evaluación, motor de escenarios, API e interfaz.",
       "impact": "El modelo alcanzó un WAPE del 9,3 %, mejoró aproximadamente un 45,8 % el baseline estacional semanal y obtuvo 4,5 sobre 5 en evaluación funcional interna.",
-      "technical": "El sistema combina un modelo HistGradientBoostingRegressor con distribución Poisson, una API FastAPI y una interfaz React; SHAP aporta explicabilidad y MLflow y DVC mantienen la trazabilidad de experimentos y artefactos.",
-      "confidentiality": "Se presenta como MVP interno y proyecto aplicado; los datos reales y los artefactos entrenados permanecen fuera del repositorio."
+      "technical": "La solución combina Python, FastAPI y React, con explicabilidad y trazabilidad de los experimentos."
     },
     "en": {
       "title": "Metro Scenario Studio",
@@ -59,11 +61,10 @@
       "strapline": "An MVP for forecasting daily demand, explaining outcomes and exploring future scenarios.",
       "context": "Planning teams have historical data, but need to anticipate changes driven by future calendars, weather, events and planned service.",
       "problem": "The work had to combine heterogeneous sources, prevent temporal leakage and present understandable predictions in a usable tool.",
-      "system": "I built the data and feature pipeline, temporal training and evaluation, API inference and a what-if interface with SHAP, history and traceability.",
-      "contribution": "I designed and implemented the pipeline, model, temporal validation, scenario engine, API, interface and reproducible environment.",
+      "system": "I built a tool combining demand forecasts, explanations and scenario exploration in an interface with history.",
+      "contribution": "I developed the entire project independently: data preparation, model, evaluation, scenario engine, API and interface.",
       "impact": "The model achieved 9.3% WAPE, improved the weekly seasonal baseline by about 45.8%, and scored 4.5 out of 5 in internal functional evaluation.",
-      "technical": "The system combines a Poisson HistGradientBoostingRegressor model, a FastAPI service and a React interface; SHAP provides explainability while MLflow and DVC preserve experiment and artifact traceability.",
-      "confidentiality": "It is presented as an internal MVP and applied project; real data and trained artifacts remain outside the public repository."
+      "technical": "The solution combines Python, FastAPI and React, with explainability and experiment tracking."
     }
   }
 }

@@ -2,7 +2,10 @@
   "code": "P010",
   "order": 10,
   "featuredOrder": 1,
-  "period": { "es": "2026 - Actualidad", "en": "2026 - Present" },
+  "period": {
+    "es": "2026 - Actualidad",
+    "en": "2026 - Present"
+  },
   "level": "featured",
   "status": {
     "es": "Plataforma operativa · I+D",
@@ -23,8 +26,8 @@
       ]
     },
     "caption": {
-      "es": "Integración funcional de una plataforma de pruebas. Diagrama conceptual, no representación física del robot.",
-      "en": "Functional integration of a test platform. Conceptual diagram, not a depiction of the physical robot."
+      "es": "Integración funcional de la plataforma Lucy. Diagrama conceptual.",
+      "en": "Functional integration of the Lucy platform. Conceptual diagram."
     }
   },
   "architecture": {
@@ -46,31 +49,25 @@
   "copy": {
     "es": {
       "title": "Lucy · BlueMonkey Robotics",
-      "subtitle": "Robótica móvil y experimentación hacia Physical AI",
-      "strapline": "Una plataforma modular de robótica móvil que ya funciona y sirve de base para investigar nuevas capacidades de percepción, control y autonomía.",
-      "context": "En BlueMonkey Robotics desarrollamos una base experimental propia para conectar mecánica, electrónica y software con tareas en el entorno físico.",
-      "problem": "La investigación necesita una plataforma reproducible sobre la que integrar componentes, observar su comportamiento y contrastar hipótesis con pruebas físicas.",
-      "system": "Lucy integra estructura modular e impresión 3D, electrónica embebida y firmware de movimiento. Combina teleoperación, lectura de encoders, odometría y supervisión con sensorización frontal.",
-      "contribution": "Coimpulso BlueMonkey Robotics y participo en el desarrollo e integración de la plataforma, conectando diseño mecánico, electrónica, firmware y herramientas de ensayo.",
-      "impact": "Disponemos de una base física operativa para evolucionar capacidades y registrar experimentos, con trazabilidad entre desarrollo, prueba funcional y validación pendiente.",
-      "technical": "El trabajo combina sistemas embebidos, control de motores, encoders, odometría, telemetría y sensores de distancia. La evolución hacia Physical AI explora cómo integrar inteligencia artificial con percepción y actuación física; existe una primera base de simulación preparada para contrastar modelos y robot.",
-      "validated": "Hay funcionamiento físico y pruebas funcionales documentadas de teleoperación y lectura del sensor frontal. Esta evidencia no equivale a una aceptación completa del control, la odometría o la autonomía.",
-      "research": "La percepción avanzada, la navegación, la autonomía y el control inteligente siguen en investigación. La simulación requiere todavía validación dinámica y contraste con el robot físico.",
-      "confidentiality": "Contrastado con documentación privada y el alcance autorizado por el titular. Solo se publica descripción funcional de alto nivel, sin CAD, esquemas, parámetros de control, revisiones, métricas privadas ni enlace al repositorio privado. No se atribuyen SLAM, ROS 2 ni autonomía avanzada implementados."
+      "subtitle": "Robótica móvil inicial hacia la Physical AI",
+      "strapline": "Una plataforma modular de robótica móvil desarrollada y validada funcionalmente, que sirve de base experimental para investigar percepción, control y autonomía.",
+      "context": "Lucy es nuestra primera plataforma y marca el inicio de BlueMonkey Robotics. Su nombre alude al célebre fósil de Australopithecus afarensis, un guiño a las primeras etapas de la evolución humana y a nuestros propios comienzos.",
+      "problem": "La concebimos como una base modular para conectar mecánica, electrónica y software, y evolucionar capacidades mediante experimentación física.",
+      "system": "La plataforma integra diseño mecánico e impresión 3D, electrónica y firmware. La teleoperación y la lectura de sensores ya se han comprobado sobre el robot físico.",
+      "contribution": "He diseñado y desarrollado toda la parte técnica de Lucy: mecánica y piezas para impresión 3D, electrónica, firmware, control, teleoperación e integración. Impulso BlueMonkey Robotics junto a un compañero y también participo en el desarrollo de negocio.",
+      "impact": "Lucy nos proporciona una plataforma física operativa sobre la que construir y probar nuevas capacidades robóticas.",
+      "technical": "Actualmente investigamos nuevas hipótesis técnicas hacia la Physical AI: cómo integrar inteligencia artificial con percepción, control e interacción con el entorno físico."
     },
     "en": {
       "title": "Lucy · BlueMonkey Robotics",
-      "subtitle": "Mobile robotics and experimentation towards Physical AI",
-      "strapline": "A working modular mobile robotics platform that provides an experimental foundation for new perception, control and autonomy capabilities.",
-      "context": "At BlueMonkey Robotics, we are developing our own experimental platform to connect mechanics, electronics and software with tasks in the physical world.",
-      "problem": "Research needs a reproducible platform for integrating components, observing behaviour and testing hypotheses through physical experiments.",
-      "system": "Lucy integrates a modular 3D-printed structure, embedded electronics and motion firmware. It combines teleoperation, encoder readings, odometry and supervision with front-facing sensing.",
-      "contribution": "I am helping build BlueMonkey Robotics and develop and integrate the platform, connecting mechanical design, electronics, firmware and test tools.",
-      "impact": "We have a working physical foundation for evolving capabilities and recording experiments, with traceability between development, functional testing and outstanding validation.",
-      "technical": "The work combines embedded systems, motor control, encoders, odometry, telemetry and distance sensors. Its development towards Physical AI explores the integration of artificial intelligence with physical perception and action; an initial simulation environment is prepared for comparing models with the robot.",
-      "validated": "Physical operation and functional tests of teleoperation and front sensor readings are documented. This evidence does not amount to complete acceptance of control, odometry or autonomy.",
-      "research": "Advanced perception, navigation, autonomy and intelligent control remain research directions. Simulation still requires dynamic validation and comparison with the physical robot.",
-      "confidentiality": "Checked against private documentation and the scope authorised by the owner. Only high-level functional information is published, without CAD, schematics, control parameters, revisions, private metrics or a private repository link. Implemented SLAM, ROS 2 and advanced autonomy are not claimed."
+      "subtitle": "An initial mobile robotics platform towards Physical AI",
+      "strapline": "A modular mobile robotics platform, developed and functionally validated, providing an experimental foundation for perception, control and autonomy research.",
+      "context": "Lucy is our first platform and marks the beginning of BlueMonkey Robotics. Its name refers to the celebrated Australopithecus afarensis fossil, a nod to early human evolution and our own beginnings.",
+      "problem": "We designed it as a modular foundation for connecting mechanics, electronics and software, and evolving capabilities through physical experiments.",
+      "system": "The platform integrates mechanical design and 3D printing, electronics and firmware. Teleoperation and sensor readings have already been tested on the physical robot.",
+      "contribution": "I designed and developed every technical part of Lucy: mechanics and parts for 3D printing, electronics, firmware, control, teleoperation and integration. I am building BlueMonkey Robotics with a colleague and also contribute to business development.",
+      "impact": "Lucy gives us a working physical platform on which to build and test new robotics capabilities.",
+      "technical": "We are currently exploring new technical hypotheses towards Physical AI: integrating artificial intelligence with perception, control and interaction with the physical world."
     }
   }
 }

@@ -95,8 +95,10 @@ const projectIndex = [...featured, ...timeline, ...lab].sort(
             )}
             <div class="print-story">
               <div>
-                <h3>{lang === "es" ? "Necesidad" : "Need"}</h3>
-                <p>{copy.problem}</p>
+                <h3>{lang === "es" ? "Contexto" : "Context"}</h3>
+                <p>
+                  {copy.context} {copy.problem}
+                </p>
               </div>
               <div>
                 <h3>{lang === "es" ? "Solución" : "Solution"}</h3>
@@ -111,22 +113,6 @@ const projectIndex = [...featured, ...timeline, ...lab].sort(
                 <p>{copy.impact}</p>
               </div>
             </div>
-            {(copy.validated || copy.research) && (
-              <div class="print-story print-validation">
-                {copy.validated && (
-                  <div>
-                    <h3>{t.validated}</h3>
-                    <p>{copy.validated}</p>
-                  </div>
-                )}
-                {copy.research && (
-                  <div>
-                    <h3>{t.research}</h3>
-                    <p>{copy.research}</p>
-                  </div>
-                )}
-              </div>
-            )}
             <div class="print-flow" aria-label={t.architecture}>
               {data.architecture[lang].map((step, index) => (
                 <span>
@@ -175,7 +161,7 @@ const projectIndex = [...featured, ...timeline, ...lab].sort(
           <div>
             <h3>{data.copy[lang].title}</h3>
             <p>{data.copy[lang].strapline}</p>
-            <p class="print-timeline-detail">{data.copy[lang].system}</p>
+            <p class="print-timeline-detail">{data.copy[lang].contribution}</p>
           </div>
         </article>
       ))}

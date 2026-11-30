@@ -2,7 +2,10 @@
   "code": "P009",
   "order": 9,
   "featuredOrder": 4,
-  "period": { "es": "2026", "en": "2026" },
+  "period": {
+    "es": "2026",
+    "en": "2026"
+  },
   "level": "featured",
   "status": {
     "es": "Prototipo de sistemas embebidos",
@@ -47,30 +50,24 @@
     "es": {
       "title": "LoraRainSensor",
       "subtitle": "Sensorización distribuida y actuación remota",
-      "strapline": "Firmware para detectar lluvia, comunicar estados por LoRa y controlar una salida configurable donde la conectividad es limitada.",
-      "context": "La detección de lluvia y el punto de actuación pueden estar separados y carecer de una red de comunicaciones disponible.",
-      "problem": "El sistema debe distinguir una orden enviada de una confirmada, recuperarse al perder el enlace y permitir configurar su respuesta ante fallos.",
-      "system": "Desarrollé un emisor y un receptor con enlace LoRa bidireccional, confirmaciones y reintentos, telemetría y control configurable de relé. Los portales locales permiten supervisar ambos nodos y administrar ajustes a distancia por radio.",
-      "contribution": "Diseñé el firmware, el protocolo de comunicación, la interfaz de administración y el registro de experimentos, integrando sensorización, comunicaciones y actuación.",
-      "impact": "El prototipo permite estudiar el comportamiento del enlace y del control mediante registros de eventos, diagnóstico y ensayos reproducibles.",
-      "technical": "Utiliza ESP32-S3 y radio LoRa. Los estados y confirmaciones se autentican; la administración remota se cifra con AES-GCM. Las actualizaciones OTA se realizan desde el Wi-Fi local de cada placa, mientras las políticas de salida gestionan temporización, rearme y pérdida de enlace.",
-      "validated": "El firmware dispone de pruebas automáticas de lógica, interfaz y criptografía, además de compilación de emisor y receptor. Estas comprobaciones verifican el software, no la cobertura de radio ni la actuación física.",
-      "research": "La aceptación en placas, la recuperación prolongada del enlace, el consumo y el comportamiento del actuador deben contrastarse en el montaje y las condiciones de uso. Se mantiene como prototipo.",
-      "confidentiality": "Fuente: repositorio público y documentación de protocolo y validación. No se atribuyen certificación, industrialización ni funcionamiento de seguridad. El cifrado de administración no se extiende a todas las tramas; OTA es local por Wi-Fi."
+      "strapline": "Un prototipo propio que conecta detección de lluvia y actuación física mediante LoRa, allí donde la conectividad es limitada.",
+      "context": "La detección de lluvia y el punto de actuación pueden estar separados, sin una red de comunicaciones compartida.",
+      "problem": "El reto era comunicar ambos puntos de forma fiable y permitir supervisar y administrar el sistema a distancia.",
+      "system": "Desarrollé dos nodos embebidos con comunicaciones LoRa bidireccionales y autenticadas, confirmación de entrega y recuperación del enlace. Integran telemetría, administración remota y control configurable de la salida física.",
+      "contribution": "Diseñé y desarrollé el sistema completo de forma individual: electrónica, firmware, comunicaciones, administración y piezas para impresión 3D.",
+      "impact": "El resultado es un prototipo distribuido que reúne sensorización y actuación, con herramientas para observar el enlace y registrar experimentos.",
+      "technical": "El diseño combina sistemas embebidos e integración física. La documentación de GitHub recoge el protocolo, la configuración y las pruebas del prototipo."
     },
     "en": {
       "title": "LoraRainSensor",
       "subtitle": "Distributed sensing and remote actuation",
-      "strapline": "Firmware for detecting rain, exchanging states over LoRa and controlling a configurable output where connectivity is limited.",
-      "context": "Rain sensing and actuation points may be separated and lack an available communication network.",
-      "problem": "The system must distinguish a sent command from an acknowledged one, recover after link loss and allow its fault response to be configured.",
-      "system": "I developed a transmitter and receiver with bidirectional LoRa, acknowledgements and retries, telemetry and configurable relay control. Local portals supervise both nodes and administer settings remotely over radio.",
-      "contribution": "I designed the firmware, communication protocol, administration interface and experiment logging, integrating sensing, communications and actuation.",
-      "impact": "The prototype supports studying link and control behaviour through event logs, diagnostics and repeatable experiments.",
-      "technical": "It uses an ESP32-S3 and LoRa radio. States and acknowledgements are authenticated; remote administration is encrypted with AES-GCM. OTA updates use each board's local Wi-Fi, while output policies manage timing, re-arming and link loss.",
-      "validated": "The firmware has automated logic, interface and cryptography checks, plus transmitter and receiver builds. These checks verify software, not radio coverage or physical actuation.",
-      "research": "Board acceptance, prolonged link recovery, power consumption and actuator behaviour need checking against the actual assembly and operating conditions. It remains a prototype.",
-      "confidentiality": "Source: public repository and protocol and validation documentation. No certification, industrialisation or safety operation is claimed. Administration encryption does not cover every frame; OTA uses local Wi-Fi."
+      "strapline": "A prototype I developed to connect rain detection and physical actuation over LoRa where connectivity is limited.",
+      "context": "Rain sensing and actuation points may be separated, without a shared communications network.",
+      "problem": "The challenge was to connect both points reliably and support remote supervision and administration.",
+      "system": "I developed two embedded nodes with bidirectional, authenticated LoRa communications, delivery acknowledgements and link recovery. They integrate telemetry, remote administration and configurable physical output control.",
+      "contribution": "I designed and developed the entire system independently: electronics, firmware, communications, administration and parts for 3D printing.",
+      "impact": "The result is a distributed sensing and actuation prototype, with tools to observe the link and record experiments.",
+      "technical": "The design combines embedded systems and physical integration. The GitHub documentation covers the prototype's protocol, configuration and tests."
     }
   }
 }

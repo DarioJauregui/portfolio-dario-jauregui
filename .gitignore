@@ -5,6 +5,7 @@ dist/
 
 # Source materials are local-only
 Assets/
+local-notes/
 
 # Generated and temporary artifacts
 tmp/

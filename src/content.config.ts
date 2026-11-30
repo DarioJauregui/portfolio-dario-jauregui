@@ -12,9 +12,6 @@ const localeCopy = z.object({
   contribution: z.string().min(20),
   impact: z.string().min(20),
   technical: z.string().min(20).optional(),
-  validated: z.string().min(20).optional(),
-  research: z.string().min(20).optional(),
-  confidentiality: z.string().min(12),
 });
 
 const mediaItem = z.object({

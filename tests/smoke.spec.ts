@@ -69,16 +69,12 @@ for (const code of ["p001", "p002", "p003", "p004", "p009", "p010"]) {
       /\/es\/#projects$/,
     );
     await expect(
-      page.getByText("Implementación técnica", { exact: true }),
+      page.getByText("Enfoque técnico", { exact: true }),
     ).toBeVisible();
     await expect(page.locator("body")).not.toContainText(
       "Límites de publicación",
     );
     await expect(page.locator("body")).not.toContainText("Internal safe");
-    if (code === "p009" || code === "p010") {
-      await expect(page.locator("#validation-title")).toBeVisible();
-      await expect(page.locator(".case-validation > div")).toHaveCount(2);
-    }
     if (code === "p010") {
       await expect(page.locator(".case-repository-link")).toHaveAttribute(
         "href",

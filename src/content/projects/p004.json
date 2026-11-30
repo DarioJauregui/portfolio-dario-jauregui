@@ -12,7 +12,10 @@
       "en": "Human review focuses on differences"
     }
   },
-  "period": { "es": "2025", "en": "2025" },
+  "period": {
+    "es": "2025",
+    "en": "2025"
+  },
   "level": "featured",
   "status": {
     "es": "Solución interna implementada",
@@ -40,26 +43,24 @@
     "es": {
       "title": "Conciliación de recaudaciones",
       "subtitle": "Automatización y gestión de excepciones",
-      "strapline": "Una solución compleja desarrollada junto al departamento Financiero para convertir conciliaciones manuales en revisión de excepciones.",
+      "strapline": "Una solución de desarrollo propio que convierte la conciliación manual de recaudaciones en revisión de excepciones.",
       "context": "La comprobación requería comparar manualmente documentos y ficheros procedentes de varias fuentes y formatos.",
       "problem": "Las diferencias de estructura y los múltiples criterios de cruce alargaban la revisión y dificultaban seguir cada discrepancia.",
-      "system": "A partir de sesiones de trabajo con el departamento Financiero, traduje casuísticas económicas y operativas en reglas verificables. El sistema ingiere Excel, CSV y XLS, normaliza registros, concilia movimientos y prepara las excepciones para revisión.",
-      "contribution": "Trabajé estrechamente con el departamento Financiero para comprender el proceso, contrastar cada casuística y desarrollar de extremo a extremo una solución compleja que el equipo pudiera revisar y utilizar con confianza.",
+      "system": "El sistema reúne ficheros de distintas fuentes, normaliza registros, aplica las reglas de conciliación y presenta las diferencias que necesitan revisión.",
+      "contribution": "Diseñé y desarrollé íntegramente la solución. Trabajé mano a mano con el departamento Financiero para comprender el proceso y traducir sus casuísticas en reglas que el equipo pudiera contrastar y utilizar con confianza.",
       "impact": "Ahorra más de diez jornadas de trabajo cada mes y convierte una comparación manual exhaustiva en un proceso repetible centrado en diferencias.",
-      "technical": "El proceso combina Python y Power Query para normalizar ficheros Excel, CSV y XLS, aplicar reglas de cruce y presentar en TerralData únicamente las excepciones que requieren revisión.",
-      "confidentiality": "La demostración usa nombres genéricos y datos sintéticos; no publica importes, referencias, formatos internos ni documentos reales."
+      "technical": "Python y Power Query automatizan el tratamiento y la conciliación; TerralData reúne las excepciones para su revisión."
     },
     "en": {
       "title": "Revenue reconciliation",
       "subtitle": "Automation and exception management",
-      "strapline": "A complex solution developed with the Finance team to turn manual reconciliation into exception-led review.",
+      "strapline": "A solution I developed to turn manual revenue reconciliation into exception-led review.",
       "context": "The check required manual comparison of documents and files arriving from several sources and in different formats.",
       "problem": "Structural differences and multiple matching criteria prolonged reviews and made each discrepancy harder to follow up.",
-      "system": "Through working sessions with the Finance team, I translated financial and operational edge cases into verifiable rules. The system ingests Excel, CSV and XLS files, normalises records, reconciles movements and prepares exceptions for review.",
-      "contribution": "I worked closely with the Finance team to understand the process, validate each edge case and develop an end-to-end complex solution the team could review and use with confidence.",
+      "system": "The system brings together files from different sources, normalises records, applies reconciliation rules and presents discrepancies for review.",
+      "contribution": "I designed and developed the entire solution. Working closely with the Finance team, I learnt the process and translated its edge cases into rules the team could check and use with confidence.",
       "impact": "It saves more than ten working days every month and turns exhaustive manual comparison into a repeatable, exception-led process.",
-      "technical": "The process combines Python and Power Query to normalise Excel, CSV and XLS files, apply matching rules and present only the exceptions that require review in TerralData.",
-      "confidentiality": "The demonstration uses generic source names and synthetic data; it does not publish amounts, references, internal formats or real documents."
+      "technical": "Python and Power Query automate processing and reconciliation; TerralData brings exceptions together for review."
     }
   }
 }

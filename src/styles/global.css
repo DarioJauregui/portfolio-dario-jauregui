@@ -956,24 +956,6 @@ a {
   color: var(--color-muted);
 }
 
-.case-validation {
-  display: grid;
-  gap: 1.6rem;
-}
-
-.case-validation h3 {
-  margin: 0 0 0.5rem;
-  color: var(--color-accent);
-  font-size: 0.95rem;
-  line-height: 1.4;
-}
-
-.case-validation p {
-  margin: 0;
-  font-size: 1.08rem;
-  line-height: 1.7;
-}
-
 .next-project {
   padding-block: clamp(3rem, 6vw, 5rem);
   border-top: 1px solid color-mix(in srgb, var(--color-ink) 16%, transparent);

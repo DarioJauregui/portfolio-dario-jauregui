@@ -79,7 +79,6 @@ test("Spanish and English contain equivalent project fields", () => {
     "system",
     "contribution",
     "impact",
-    "confidentiality",
   ];
   for (const entry of entries) {
     for (const lang of ["es", "en"]) {
@@ -118,19 +117,10 @@ test("Spanish and English contain equivalent project fields", () => {
     undefined,
     "Lucy has no authorised public photograph",
   );
-  assert.equal(lucy.repository, undefined, "Lucy's repository is private");
-  for (const entry of entries.filter(({ code }) =>
-    ["P009", "P010"].includes(code),
-  ))
+  assert.equal(lucy.repository, undefined, "Lucy links to the project website");
+  for (const entry of entries)
     for (const lang of ["es", "en"]) {
-      assert.ok(
-        entry.copy[lang].validated?.trim(),
-        `${entry.code}.${lang}.validated`,
-      );
-      assert.ok(
-        entry.copy[lang].research?.trim(),
-        `${entry.code}.${lang}.research`,
-      );
+      assert.equal(entry.copy[lang].confidentiality, undefined);
     }
 });
 
@@ -143,10 +133,8 @@ test("approved metrics and collaboration wording are preserved", () => {
   assert.match(byCode.P004.copy.es.impact, /diez jornadas/);
   assert.match(byCode.P004.copy.es.contribution, /departamento Financiero/);
   assert.match(byCode.P005.copy.es.contribution, /empresa externa/);
-  assert.match(
-    byCode.P008.copy.es.confidentiality,
-    /no se afirma certificación/,
-  );
+  assert.equal(byCode.P008.status.es, "Prototipo preventivo");
+  assert.equal(byCode.P009.status.es, "Prototipo de sistemas embebidos");
 });
 
 test("public captures and references use approved product evidence", () => {

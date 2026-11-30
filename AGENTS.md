@@ -26,13 +26,13 @@
 
 - `Assets/` y especialmente `Assets/raw/` son fuente local de solo lectura y nunca se versionan.
 - No publicar datos reales, credenciales, URLs o rutas internas, endpoints, nombres de equipos, identificadores operativos, artefactos de modelos ni infraestructura sensible.
-- Las capturas autorizadas se publican únicamente como derivados completos y saneados en `public/media/`; nunca copiar originales de `Assets` al despliegue. Los rectángulos de ocultación se documentan en `scripts/sanitize-media.py`.
-- Las restricciones editoriales y de confidencialidad permanecen en los datos y en `PUBLISHING_REVIEW.md`; nunca se muestran al visitante.
+- Las capturas autorizadas se publican únicamente como derivados completos y saneados en `public/media/`; nunca copiar originales de `Assets` al despliegue.
+- Las notas editoriales, fuentes y revisiones de publicación se conservan solo en `local-notes/`, excluido de Git. Los JSON públicos contienen únicamente contenido para el visitante.
 - No usar métricas inventadas o decorativas. Las cifras aprobadas aparecen con tamaño moderado y contexto, una sola vez por pieza.
 - P003 es un MVP interno y proyecto aplicado. P005 debe acreditar el desarrollo externo de formularios. P008 y P009 no tienen afirmaciones de homologación, certificación o despliegue de seguridad.
-- P010 integra Lucy en BlueMonkey Robotics: distinguir pruebas funcionales, aceptación pendiente y Physical AI como investigación. No publicar imágenes ficticias, CAD, esquemas ni enlaces al repositorio privado.
-- P009 usa LoRa: estados autenticados, administración cifrada y OTA local por Wi-Fi. Las pruebas de software no acreditan validación física. P011 no debe añadir metodología, equipos o resultados sin confirmación documental.
-- Mantener `PUBLISHING_REVIEW.md` actualizado con cada recurso público.
+- P010 integra Lucy en BlueMonkey Robotics: distinguir naturalmente las capacidades funcionales y Physical AI como investigación, sin advertencias reiteradas ni detalles internos. Mantener el diagrama funcional.
+- P009 se presenta como prototipo de comunicaciones LoRa y actuación física; los detalles de implementación se consultan en su documentación enlazada. P011 no debe añadir metodología, equipos o resultados sin confirmación.
+- Mantener la revisión local de publicación actualizada con cada recurso público. No modificar el historial de Git para retirar notas de versiones anteriores.
 
 ## PDF y despliegue
 

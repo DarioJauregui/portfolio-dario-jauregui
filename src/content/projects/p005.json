@@ -1,9 +1,15 @@
 {
   "code": "P005",
   "order": 5,
-  "period": { "es": "2026", "en": "2026" },
+  "period": {
+    "es": "2026",
+    "en": "2026"
+  },
   "level": "project",
-  "status": { "es": "Trabajo colaborativo", "en": "Collaborative delivery" },
+  "status": {
+    "es": "Proceso digitalizado",
+    "en": "Digitised workflow"
+  },
   "architecture": {
     "es": [
       "Formularios",
@@ -27,9 +33,8 @@
       "context": "Los procesos de atención al cliente dependían de capturas en papel y de circuitos de tratamiento difíciles de seguir.",
       "problem": "Digitalizar el proceso requería coordinar formularios, integración, normalización y uso posterior de los datos.",
       "system": "Las ETL normalizan los datos capturados y los preparan para seguimiento, análisis, consulta y tratamiento interno.",
-      "contribution": "Diseñé los formularios y la arquitectura de integración y automatización. Una empresa externa desarrolló los formularios web.",
-      "impact": "Sustitución de procesos en papel por un circuito estructurado y trazable.",
-      "confidentiality": "La colaboración y la autoría se describen con precisión; no se publican formularios ni flujos internos."
+      "contribution": "Diseñé el proceso completo y desarrollé la integración, las ETL y la automatización. Una empresa externa implementó los formularios web a partir de mi diseño.",
+      "impact": "Sustitución de procesos en papel por un circuito estructurado y trazable."
     },
     "en": {
       "title": "Digitising customer service processes",
@@ -37,9 +42,8 @@
       "context": "Customer service processes relied on paper capture and treatment workflows that were difficult to track.",
       "problem": "Digitisation required forms, integration, normalisation and downstream use of the resulting data to work together.",
       "system": "ETL processes normalise captured data and prepare it for tracking, analysis, consultation and internal handling.",
-      "contribution": "I designed the forms and the integration and automation architecture. An external company developed the web forms.",
-      "impact": "Paper-based processes were replaced by a structured and traceable workflow.",
-      "confidentiality": "The collaboration and authorship are stated precisely; forms and internal workflows are not published."
+      "contribution": "I designed the complete workflow and developed the integration, ETL and automation. An external company implemented the web forms from my design.",
+      "impact": "Paper-based processes were replaced by a structured and traceable workflow."
     }
   }
 }

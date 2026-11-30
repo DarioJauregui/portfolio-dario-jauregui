@@ -1,6 +1,6 @@
 # Portfolio de Darío Jáuregui
 
-Portfolio profesional bilingüe de Darío Jáuregui, AI, Robotics, Data & Automation Engineer. Un índice editorial permite recorrer once proyectos y profundizar en seis casos de estudio, equilibrando robótica, IA aplicada, sistemas embebidos y productos de datos. Los portfolios PDF se generan desde la misma fuente.
+Portfolio profesional bilingüe de Darío Jáuregui, AI, Robotics, Data & Automation Engineer. Presenta una selección de once trabajos y seis casos de estudio de su trayectoria en robótica, IA aplicada, sistemas embebidos y productos de datos. Los portfolios PDF se generan desde la misma fuente.
 
 ## Stack
 
@@ -40,7 +40,7 @@ npm run ci          # Validación completa, enlaces y navegación
 - `src/i18n/`: textos de interfaz ES/EN.
 - `src/data/`: presentación personal, enlaces y configuración editorial.
 
-Los códigos P001–P010 conservan sus anclas y rutas. P011 identifica el TFG sobre una interfaz cerebro-computadora RSVP. La portada y la impresión comparten la selección de `src/data/projects.ts`; los diagramas se definen en el contenido. Las cuestiones editoriales pendientes se recogen en `PUBLISHING_REVIEW.md`.
+Los códigos P001–P010 conservan sus anclas y rutas. P011 identifica el TFG sobre una interfaz cerebro-computadora RSVP. La portada y la impresión comparten la selección de `src/data/projects.ts`; los diagramas se definen en el contenido.
 
 Para añadir un proyecto, duplica una entrada JSON de la colección adecuada, completa ES y EN, conserva un `code` único y ejecuta `npm run check` y `npm run test`. Los componentes no deben contener hechos de proyecto.
 
@@ -52,16 +52,6 @@ Las rutas `/es/print/` y `/en/print/` usan las mismas fuentes estructuradas que 
 - `dario-jauregui-portfolio-en.pdf`
 
 Los archivos se crean en `public/downloads/` y se incorporan a `dist/` en el segundo build de `npm run build:full`.
-
-## Capturas públicas
-
-Los originales permanecen ignorados en `Assets/raw/`. Los derivados WebP completos de P001 y P002 se regeneran localmente con:
-
-```bash
-python scripts/sanitize-media.py
-```
-
-El script aplica pixelado irreversible solo a identidades, identificadores y cifras operativas concretas. No forma parte del build porque las fuentes originales nunca se copian al repositorio ni al artefacto público.
 
 ## CI/CD y GitHub Pages
 
@@ -83,9 +73,5 @@ Cuando exista un dominio:
 Este repositorio publica con un workflow de GitHub Actions: GitHub ignora y no requiere un archivo `CNAME` dentro del artefacto desplegado.
 
 No se configura DNS antes de elegir y comprar el dominio.
-
-## Material que nunca se publica
-
-`Assets/`, briefs, documentos personales, capturas originales, datos reales, credenciales, `.env`, artefactos de modelos, rutas internas, temporales y documentos editables quedan fuera de Git. Las decisiones de publicación se registran en `PUBLISHING_REVIEW.md`.
 
 Este repositorio se publica sin licencia de código abierto.

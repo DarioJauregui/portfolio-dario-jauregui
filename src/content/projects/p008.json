@@ -1,9 +1,15 @@
 {
   "code": "P008",
   "order": 8,
-  "period": { "es": "2025", "en": "2025" },
+  "period": {
+    "es": "2025",
+    "en": "2025"
+  },
   "level": "project",
-  "status": { "es": "Prototipo preventivo", "en": "Preventive prototype" },
+  "status": {
+    "es": "Prototipo preventivo",
+    "en": "Preventive prototype"
+  },
   "architecture": {
     "es": [
       "Detección de proximidad",
@@ -26,8 +32,7 @@
       "problem": "El proyecto exploró una advertencia temprana y comprensible ante una posible situación de proximidad.",
       "system": "El prototipo integra detección mediante baliza, comunicación entre dispositivos y una lógica que activa avisos sonoros y luminosos ante una situación de proximidad.",
       "contribution": "Participé en el diseño del principio de detección, la integración de dispositivos y la lógica de activación de los avisos físicos.",
-      "impact": "El trabajo permitió materializar y evaluar el principio técnico de alerta.",
-      "confidentiality": "Se presenta como sistema preventivo; no se afirma certificación, homologación ni despliegue de seguridad."
+      "impact": "El trabajo permitió materializar y evaluar el principio técnico de alerta."
     },
     "en": {
       "title": "Anti-collision alert for a bimodal vehicle",
@@ -36,8 +41,7 @@
       "problem": "The project explored an early and understandable warning for a potential proximity situation.",
       "system": "The prototype integrates beacon-based detection, communication between devices and logic that activates audible and visual warnings in a proximity situation.",
       "contribution": "I contributed to the detection principle, device integration and the logic that activates physical warnings.",
-      "impact": "The work made it possible to materialise and assess the technical alert principle.",
-      "confidentiality": "It is presented as a preventive system; no certification, approval or safety deployment is claimed."
+      "impact": "The work made it possible to materialise and assess the technical alert principle."
     }
   }
 }

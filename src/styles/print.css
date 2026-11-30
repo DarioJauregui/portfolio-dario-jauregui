@@ -322,10 +322,6 @@ a {
   line-height: 1.4;
 }
 
-.print-validation {
-  margin-top: 4mm;
-}
-
 .print-flow {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
